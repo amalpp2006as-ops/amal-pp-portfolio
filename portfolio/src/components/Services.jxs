@@ -1,0 +1,83 @@
+import "./Services.css";
+
+const services = [
+  {
+    title: "Business Websites",
+    description:
+      "Modern websites that help businesses build trust and attract more customers."
+  },
+  {
+    title: "E-Commerce",
+    description:
+      "Fast online stores with secure payments and an excellent shopping experience."
+  },
+  {
+    title: "React Development",
+    description:
+      "Scalable React applications with clean code and modern architecture."
+  },
+  {
+    title: "UI / UX Design",
+    description:
+      "Beautiful interfaces designed for better user experience and conversions."
+  },
+  {
+    title: "Website Maintenance",
+    description:
+      "Keep your website updated, secure and running smoothly 24/7."
+  },
+  {
+    title: "SEO Optimization",
+    description:
+      "Improve your search rankings and reach more customers organically."
+  }
+];
+
+function Services() {
+  return (
+    <section className="services">
+
+      <p className="section-tag">
+        OUR SERVICES
+      </p>
+
+      <h2>
+        Everything You Need
+        <br />
+        <span>To Grow Online</span>
+      </h2>
+
+      <p className="section-description">
+        We provide complete web development solutions for startups,
+        businesses and growing brands.
+      </p>
+
+      <div className="service-grid">
+
+        {services.map((service, index) => (
+
+          <div className="service-card" key={index}>
+
+            <div className="number">
+              0{index + 1}
+            </div>
+
+            <h3>{service.title}</h3>
+
+            <p>{service.description}</p>
+
+            <button>
+              Learn More →
+            </button>
+
+          </div>
+
+        ))}
+
+      </div>
+
+    </section>
+  );
+}
+
+export default Services;
